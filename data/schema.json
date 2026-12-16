@@ -1,0 +1,50 @@
+{
+  "repo": "reddit-ai-discussions-dataset",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "reddit_ai_discussions.parquet",
+      "rows": 2299906,
+      "bytes": 254402655,
+      "columns": [
+        {
+          "column": "source",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "record_kind",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "disclosure",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "subreddit",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "score",
+          "type": "DOUBLE"
+        },
+        {
+          "column": "reactions",
+          "type": "VARCHAR[]"
+        },
+        {
+          "column": "text",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "topic",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}
